@@ -1,6 +1,6 @@
 {
- "build": 230,
- "version": "1.9.0",
+ "build": 240,
+ "version": "1.9.1",
  "shell": 2,
  "notes": [
   "Doce Supremos y dos fusiones, con los dibujos de tus hojas y ataques propios cada uno.",
@@ -12,12 +12,12 @@
   "La ruleta tiene su sitio en la base, y enseña la probabilidad de verdad.",
   "Pasa tu partida del celular a la computadora: AJUSTES, PASAR MI PARTIDA."
  ],
- "file": "app.html?v=230",
- "sha": "10f9eefaca1cedddaa99050aa948206280bd7c787f51daa5120bb13037d00c12",
- "sig": "MEUCIQCWJUp26nHOz8ZhnsXecVtThdDPDGR0I7rO6C8r1Mf7eQIgIegWsYScT4NaCmegR62CcgigIb26IqzHDgHGXaQ/xFE=",
- "dev": "desarrollo.bin?v=230",
- "devSha": "222b0897ed96efb7483de37df55a9a5ed65d42caacfc006bf0338b84ba8efd04",
- "devSig": "MEUCIQDxqII3hvVGCkXDGpzCMlNHzdk8E8L+GrwmQGxyBFCgkQIgAVurXEv7s57osLfvzrfusT8WoMJ+hWEhIHnWeP8lT5Y=",
- "apk": "omnitrix.apk?v=230",
- "apkSha": "62c0a0e0ab419b32b5bd68dcbf81a2f414dbbdc7eea9ed79512bf994ada317b9"
+ "file": "app.html?v=240",
+ "sha": "6f274b2a30cc55111d06abf7c41425f330629345c88d1c4bace99288ca0703f9",
+ "sig": "MEYCIQDIvphd72kIIJgGGNs5889gtkIgPRiv2sTKiuBJsRUlEQIhAKJV044VJNATAzB6/dBIjeRb0WEYf7c9iInrTsqm2YXH",
+ "dev": "desarrollo.bin?v=240",
+ "devSha": "0e2aa6ec76fc467843b6f5ae54fd27b4b3b87750cc55d4d4842daec31b328f1f",
+ "devSig": "MEYCIQCuZOnnFfcMVb/MkZ5hSW/8AiUBDKIy8n7VruXq4tcXlwIhALir7bGxicZ/g3HlgnKZ7rBQDBggKdnW2I+GGUkGRnGV",
+ "apk": "omnitrix.apk?v=240",
+ "apkSha": "42f1d04430bf7b36aa2c07a781f132fd964d900af48dd7fdcbacf1ca9d36f38e"
 }
