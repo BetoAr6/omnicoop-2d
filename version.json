@@ -1,23 +1,22 @@
 {
- "build": 260,
- "version": "1.11.0",
+ "build": 270,
+ "version": "1.12.0",
  "shell": 2,
  "notes": [
-  "La campaña ahora va por etapas: cada Ben contra los villanos de su propia serie.",
-  "Pasa de 11 a 15 niveles, con jefes nuevos: Comandante DNAlien, Kevin 11 Supremo y más.",
-  "Empiezas con cuatro: Heatblast, XLR8, Four Arms y Diamondhead. El resto, por etapas.",
-  "Conseguir todos los alienígenas lleva más tiempo: salen menos en la ruleta.",
-  "Animaciones nuevas al correr, saltar, disparar, ganar y transformarte.",
-  "Arreglado: podías quedarte inflado y sin moverte al cambiar de alienígena.",
-  "Tu partida se conserva entera. Los niveles nuevos que te falten salen sin estrellas.",
-  "¿La quieres vivir desde el principio? AJUSTES, BORRAR CAMPAÑA."
+  "Cada misión especial se juega con el Ben de su serie. Sin ese Ben, no se abre.",
+  "Los Supremos son cosa de Ben Supremacía. Dos misiones nuevas para los demás:",
+  "EL JUICIO DE ALIEN X, con Fuerza Alienígena: contra Albedo, que se transforma como tú.",
+  "EL ROBO DE FEEDBACK, con Omniverse: Feedback, Swampfire y Atomix.",
+  "Cada alienígena tiene ahora su forma de estar, correr, saltar y celebrar.",
+  "XLR8 y Fasttrack dejan estela, Echo Echo y Ditto celebran con sus copias.",
+  "No pierdes nada: lo que ya habías ganado sigue siendo tuyo."
  ],
- "file": "app.html?v=260",
- "sha": "e326bbd4e39a422920c1642a7b6b7db6f56fa556fc6aa64f1423abedff9bc77c",
- "sig": "MEUCIQCpOQJpg7FF27bDOytzIKzERal8EU3uVGWfSC7ymzEpQQIgdXNuNEo0W0ZTVjEbEdj6dMdT8sD/rwBQeA8ZmnzrI94=",
- "dev": "desarrollo.bin?v=260",
- "devSha": "a754ff0e8b85891d339e41da789889895c5a8f34de0c0a1b0a80d249473574de",
- "devSig": "MEQCIDZC1LLF368JIJKb4V0P6dXL1L/qEFTg/B0xzunOzGBEAiB3kFXFl7JRHtXbRX2Nolp+uLmfKwMRjdX8vESfP7hKMg==",
- "apk": "omnitrix.apk?v=260",
- "apkSha": "08a756f4dfc04aa0d35bbb7245038693043767284e73fbdb3419ebc8a583b8e7"
+ "file": "app.html?v=270",
+ "sha": "ca24c8c31a0d96a0a1bdeb4b4ee85cb9e0f92f6d2e0839918df8be0e10158eb1",
+ "sig": "MEQCIFBqE8hV/HDE3hHIScNasCerx5QLlxOTnHGzgtIqCW83AiB1CTC+X64Apq2iib9J45vfN6S3Sh/A7JxKoUDSelkXQQ==",
+ "dev": "desarrollo.bin?v=270",
+ "devSha": "383f13546fd9b7b692acb54ef8eeb67af7730d439a35eabfe346c8a31b5cc9a0",
+ "devSig": "MEUCIHZSWkyT+AqPzr7fH8LViZj/C619AzTSzmBjPs9wavvXAiEAqLAeuJ7r++jOOe4SlMAM3TYKKGq2u3zdnqGLe0GHQ88=",
+ "apk": "omnitrix.apk?v=270",
+ "apkSha": "964995f6896eed097b5d455751aed3f2f9377e88e89c0557c1d2fdf1f84fbca6"
 }
