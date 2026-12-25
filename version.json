@@ -1,23 +1,23 @@
 {
- "build": 220,
- "version": "1.8.1",
+ "build": 230,
+ "version": "1.9.0",
  "shell": 2,
  "notes": [
-  "Fuera los siete alienígenas inventados: las misiones dan ahora a los de verdad.",
-  "Gánalos en su misión: Chromastone, Whampire, Feedback, Rath, Way Big, Atomix y Alien X.",
-  "Si ya tenías alguno, lo conservas. Si ya superaste su misión, te llega solo.",
-  "Siete misiones especiales: la invasión Highbreed, la llegada de Vilgax, Galván Prime y más.",
-  "La ruleta tiene su sitio en la base: gira con las fichas que ganas jugando.",
-  "Premios nuevos: fichas, auras de color y una segunda oportunidad si caes.",
-  "La ruleta ya no da siempre un alienígena: ahora enseña la probabilidad de verdad.",
-  "Arreglado: la escena final llena la pantalla y desfilan todos tus alienígenas."
+  "Doce Supremos y dos fusiones, con los dibujos de tus hojas y ataques propios cada uno.",
+  "Humungousaur, Swampfire, Echo Echo, Wildmutt, Way Big y Cannonbolt: un Supremo por misión.",
+  "Con tres estrellas te llevas otro: Big Chill, Rath, Spidermonkey, Gravattack y más.",
+  "Atomic-X y Humungoopsaur te esperan dentro del Omnitrix, tras el nivel 11.",
+  "Los alienígenas inventados ya no están. Si superaste una misión, te llegan los nuevos.",
+  "Chromastone, Rath, Way Big, Alien X y los demás vuelven a sus ruletas. No pierdes a nadie.",
+  "La ruleta tiene su sitio en la base, y enseña la probabilidad de verdad.",
+  "Pasa tu partida del celular a la computadora: AJUSTES, PASAR MI PARTIDA."
  ],
- "file": "app.html?v=220",
- "sha": "757dc75fad9131d9245acbf348da68e8dddc1ed3c726855b2b08fbd4363e2f47",
- "sig": "MEQCIBzlcJidZb/QgRcIhOwAQfkHTZP82Sty1jpLxKH+tdjrAiABJ/nK0NwiCwPryHJZ1em5G58OWQQzMar7FNpDiin5lQ==",
- "dev": "desarrollo.bin?v=220",
- "devSha": "d68f361328bbcd3377ac0420a670fa1eb6df26be6072e03566bb2767cda1674a",
- "devSig": "MEUCIQDyJtfH5e53UKmzVY0OuDrgrPpLXcqVxXSd1mCLgj7IogIgBYAuKShs4okEhDBwCdUeJ+CIib08KVaYkvzTvXCN78E=",
- "apk": "omnitrix.apk?v=220",
- "apkSha": "3c94fe42443c755ffb9be7f4f83ee25b699cb871684773a18fc34b3f0754849c"
+ "file": "app.html?v=230",
+ "sha": "10f9eefaca1cedddaa99050aa948206280bd7c787f51daa5120bb13037d00c12",
+ "sig": "MEUCIQCWJUp26nHOz8ZhnsXecVtThdDPDGR0I7rO6C8r1Mf7eQIgIegWsYScT4NaCmegR62CcgigIb26IqzHDgHGXaQ/xFE=",
+ "dev": "desarrollo.bin?v=230",
+ "devSha": "222b0897ed96efb7483de37df55a9a5ed65d42caacfc006bf0338b84ba8efd04",
+ "devSig": "MEUCIQDxqII3hvVGCkXDGpzCMlNHzdk8E8L+GrwmQGxyBFCgkQIgAVurXEv7s57osLfvzrfusT8WoMJ+hWEhIHnWeP8lT5Y=",
+ "apk": "omnitrix.apk?v=230",
+ "apkSha": "62c0a0e0ab419b32b5bd68dcbf81a2f414dbbdc7eea9ed79512bf994ada317b9"
 }
