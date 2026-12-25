@@ -1,23 +1,21 @@
 {
- "build": 190,
- "version": "1.6.0",
+ "build": 200,
+ "version": "1.7.0",
  "shell": 2,
  "notes": [
-  "Apuntar con el dedo, arreglado: tus ataques van al rival marcado, toques como toques.",
-  "Arrastra un botón para apuntar tú; vuelve al centro para cancelar.",
-  "Los disparos se adelantan al movimiento del rival: aciertan 9 de cada 10.",
-  "La esquiva corta tus propios ataques largos y te levanta del suelo.",
-  "En el celular, pantalla completa: sin franjas negras y con los botones en las esquinas.",
-  "Botones con nombre, letra más legible y vibración. Se cambia en AJUSTES.",
-  "Entre pelea y pelea se corre, y los saltos dan más tiempo a reaccionar.",
-  "Los jefes ya no te encadenan sin dejarte jugar. A cambio, todos pegan más fuerte."
+  "Pasa tu partida del celular a la computadora con un código: AJUSTES, PASAR MI PARTIDA.",
+  "Seis esquivas seguidas, sin gastar energía. En cuanto paras, se recargan solas.",
+  "Los enemigos avisan con un «!» antes de pegar: ahora sí da tiempo a esquivar.",
+  "La esquiva te hace intocable un poco más de tiempo.",
+  "El Omnitrix vuelve a los 15 segundos en vez de 25.",
+  "Arreglado: los enemigos del nivel 1 desaparecían de la pantalla al atacar."
  ],
- "file": "app.html?v=190",
- "sha": "84fc9991ca0b1a8c13ec27d6742c49ed3e85e903830339f8363ba3d673ce420a",
- "sig": "MEUCIFlTYYfvI60VMK4/gRNH6sOIp93EyfVPArrJtwv9O9nhAiEAxnPHEHrqHDJ35Ac1LFFndydHyZBmA/E6BTNqQuPEmFY=",
- "dev": "desarrollo.bin?v=190",
- "devSha": "d9ce733bd4e66b72d2dfa7f036e1317aa9f6002d2b021c3e6246a08f690d3683",
- "devSig": "MEUCIQDmekv1glJr+BvFa9NPd1Jn0VYSaI9bStwXb7O+H9y0ggIgfya3PrOggS2BzFmkXM2hykj7krJf+MHBEs5TmEDpDsA=",
- "apk": "omnitrix.apk?v=190",
- "apkSha": "c1ba05f9b5b755f431fd06aad45020a9c073f98a65ba54687bedc6569953ebac"
+ "file": "app.html?v=200",
+ "sha": "51fea8c4b300e38dc5e0d12b816e6658e5fbd514bc6b3bb5818e39c6bd45e600",
+ "sig": "MEQCIB8k4AqXzb2tssd0JY5MK6nrgdAv34Dfq8yXnOcxCdRlAiBoRFCYMfKTZUkGdc3hYmudwpYP2PmAvIhDlarB1w26Tw==",
+ "dev": "desarrollo.bin?v=200",
+ "devSha": "aba82c444248004b51858fe49c48f49694e19df4933c17cabf0151820f065601",
+ "devSig": "MEUCIQCff8OzDuTtAbdOgEhY4+GPj1soBTuinwMW7cPl5+VuvwIgbJpQaerTO6xACy+3ZICxfxYcc9guAYQ1S00Hz5UcMT8=",
+ "apk": "omnitrix.apk?v=200",
+ "apkSha": "c07466b61883bff8c50ee90764f8fe0ea6ef7aa1da8b71ec8952424ac2c2cdc1"
 }
