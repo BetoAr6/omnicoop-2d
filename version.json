@@ -1,23 +1,23 @@
 {
- "build": 180,
- "version": "1.5.0",
+ "build": 190,
+ "version": "1.6.0",
  "shell": 2,
  "notes": [
-  "62 alienígenas con ataques propios: 186 habilidades y definitivas, ninguna repetida.",
-  "Salen de la serie y de los juegos oficiales: cada ficha de HABILIDADES dice de dónde.",
-  "Cada alienígena remata su agarre a su manera: agarra y pulsa otra vez el mismo botón.",
-  "Los que disparan también agarran: pulsa el botón de disparo pegado al rival.",
-  "Golpes, técnicas de combo y esquivas distintos para cada uno.",
-  "Los cuatro Ben de la serie: Clásico, Fuerza Alienígena, Supremacía y Omniverse.",
-  "Termina el juego y cualquiera de los cuatro llevará a todos los alienígenas.",
-  "Las habilidades ya no te hacen intocable: te protegen, pero los golpes cuentan."
+  "Apuntar con el dedo, arreglado: tus ataques van al rival marcado, toques como toques.",
+  "Arrastra un botón para apuntar tú; vuelve al centro para cancelar.",
+  "Los disparos se adelantan al movimiento del rival: aciertan 9 de cada 10.",
+  "La esquiva corta tus propios ataques largos y te levanta del suelo.",
+  "En el celular, pantalla completa: sin franjas negras y con los botones en las esquinas.",
+  "Botones con nombre, letra más legible y vibración. Se cambia en AJUSTES.",
+  "Entre pelea y pelea se corre, y los saltos dan más tiempo a reaccionar.",
+  "Los jefes ya no te encadenan sin dejarte jugar. A cambio, todos pegan más fuerte."
  ],
- "file": "app.html?v=180",
- "sha": "aab8dd3506a0a140de43b5fdbb14bd600713e62e74082645e21e297fe5e3e6d9",
- "sig": "MEYCIQCbBIfu73B5HOILeG1IisRsYA+7rJtX5IB9qkcH0O7YKgIhAN7sMWXHKHDfC07/kn9hHsOo0u+6BKDuBZYgvuI5K0df",
- "dev": "desarrollo.bin?v=180",
- "devSha": "4dee6a40534931bd0f2f102dae9bf1199c9a3e789dad56f346630d0d890be791",
- "devSig": "MEYCIQCmIgGD9u9OnechxLl4wvhcmO4vhixYAI/hF31SK5od2gIhALviUVEzdPQKXSMHyZCxDwj15DZphEIEl9aeeoijetHK",
- "apk": "omnitrix.apk?v=180",
- "apkSha": "59db0914b47950483ca4ad932778671dbffdbc3cbbe2b2d1397c00f7538004e2"
+ "file": "app.html?v=190",
+ "sha": "84fc9991ca0b1a8c13ec27d6742c49ed3e85e903830339f8363ba3d673ce420a",
+ "sig": "MEUCIFlTYYfvI60VMK4/gRNH6sOIp93EyfVPArrJtwv9O9nhAiEAxnPHEHrqHDJ35Ac1LFFndydHyZBmA/E6BTNqQuPEmFY=",
+ "dev": "desarrollo.bin?v=190",
+ "devSha": "d9ce733bd4e66b72d2dfa7f036e1317aa9f6002d2b021c3e6246a08f690d3683",
+ "devSig": "MEUCIQDmekv1glJr+BvFa9NPd1Jn0VYSaI9bStwXb7O+H9y0ggIgfya3PrOggS2BzFmkXM2hykj7krJf+MHBEs5TmEDpDsA=",
+ "apk": "omnitrix.apk?v=190",
+ "apkSha": "c1ba05f9b5b755f431fd06aad45020a9c073f98a65ba54687bedc6569953ebac"
 }
