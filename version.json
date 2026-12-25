@@ -1,23 +1,23 @@
 {
- "build": 210,
- "version": "1.8.0",
+ "build": 220,
+ "version": "1.8.1",
  "shell": 2,
  "notes": [
+  "Fuera los siete alienígenas inventados: las misiones dan ahora a los de verdad.",
+  "Gánalos en su misión: Chromastone, Whampire, Feedback, Rath, Way Big, Atomix y Alien X.",
+  "Si ya tenías alguno, lo conservas. Si ya superaste su misión, te llega solo.",
   "Siete misiones especiales: la invasión Highbreed, la llegada de Vilgax, Galván Prime y más.",
-  "Cada misión tiene su reto: defender un refugio, romper portales, cargar cañones, dar luz.",
-  "Siete alienígenas especiales, creados para este juego. Solo se ganan en su misión.",
   "La ruleta tiene su sitio en la base: gira con las fichas que ganas jugando.",
   "Premios nuevos: fichas, auras de color y una segunda oportunidad si caes.",
   "La ruleta ya no da siempre un alienígena: ahora enseña la probabilidad de verdad.",
-  "Un villano nuevo, El Carcelero, y siete escenarios nuevos.",
-  "Todo funciona a solas, entre dos y online hasta cuatro."
+  "Arreglado: la escena final llena la pantalla y desfilan todos tus alienígenas."
  ],
- "file": "app.html?v=210",
- "sha": "9bae650bb17c1de38c63b26299f36b34e5b040f7188e6c6f16289c42eec75195",
- "sig": "MEYCIQDmrZudwUuCcoobiLReL3fi3BQXROclHlxN8I4p+dDXyAIhAKBRnIe7mF3Xean7nTSVJMSiyv5QZnbmvAI8pfU44NhH",
- "dev": "desarrollo.bin?v=210",
- "devSha": "53d6dc0ffae0f6a5ae79ac29a2e6c2becae63a423f3d8dbdfaea33f77c87ddca",
- "devSig": "MEYCIQCvyDeU5i4hv2Oa6c09acTseH0vBU2ieb3oOdzP7UD7dwIhAMDLjufwnDSuKILn5R9OcGF8U9WUI6KxOT5Ke8kGyslD",
- "apk": "omnitrix.apk?v=210",
- "apkSha": "34d50cae1303e88cca9a0091ad1d716189d3d0b14b9f2c492788b56bf04f11fe"
+ "file": "app.html?v=220",
+ "sha": "757dc75fad9131d9245acbf348da68e8dddc1ed3c726855b2b08fbd4363e2f47",
+ "sig": "MEQCIBzlcJidZb/QgRcIhOwAQfkHTZP82Sty1jpLxKH+tdjrAiABJ/nK0NwiCwPryHJZ1em5G58OWQQzMar7FNpDiin5lQ==",
+ "dev": "desarrollo.bin?v=220",
+ "devSha": "d68f361328bbcd3377ac0420a670fa1eb6df26be6072e03566bb2767cda1674a",
+ "devSig": "MEUCIQDyJtfH5e53UKmzVY0OuDrgrPpLXcqVxXSd1mCLgj7IogIgBYAuKShs4okEhDBwCdUeJ+CIib08KVaYkvzTvXCN78E=",
+ "apk": "omnitrix.apk?v=220",
+ "apkSha": "3c94fe42443c755ffb9be7f4f83ee25b699cb871684773a18fc34b3f0754849c"
 }
