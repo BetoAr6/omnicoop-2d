@@ -1,23 +1,22 @@
 {
- "build": 240,
- "version": "1.9.1",
+ "build": 250,
+ "version": "1.10.0",
  "shell": 2,
  "notes": [
-  "Doce Supremos y dos fusiones, con los dibujos de tus hojas y ataques propios cada uno.",
-  "Humungousaur, Swampfire, Echo Echo, Wildmutt, Way Big y Cannonbolt: un Supremo por misión.",
-  "Con tres estrellas te llevas otro: Big Chill, Rath, Spidermonkey, Gravattack y más.",
-  "Atomic-X y Humungoopsaur te esperan dentro del Omnitrix, tras el nivel 11.",
-  "Los alienígenas inventados ya no están. Si superaste una misión, te llegan los nuevos.",
-  "Chromastone, Rath, Way Big, Alien X y los demás vuelven a sus ruletas. No pierdes a nadie.",
-  "La ruleta tiene su sitio en la base, y enseña la probabilidad de verdad.",
-  "Pasa tu partida del celular a la computadora: AJUSTES, PASAR MI PARTIDA."
+  "Los Supremos ahora evolucionan como en la serie: transfórmate y pulsa SUPREMO (tecla X).",
+  "Tres dificultades: NORMAL, MEDIA y HÉROE. Los esbirros ya aguantan y pegan de verdad.",
+  "Si jugabas en BRUTAL, pasas a HÉROE. Se cambia en AJUSTES o en el mapa.",
+  "Nuevo: BEN 10.000, con dos Omnitrix. Se une al superar el nivel 8.",
+  "Trae cuatro fusiones: Fourmungousaur, Crashocker, Uprigg y Big Chuck.",
+  "El Supremo sube de nivel junto con su alienígena, y gasta la batería más rápido.",
+  "Al ganar un Supremo te llevas también a su alienígena, con cualquier Ben."
  ],
- "file": "app.html?v=240",
- "sha": "6f274b2a30cc55111d06abf7c41425f330629345c88d1c4bace99288ca0703f9",
- "sig": "MEYCIQDIvphd72kIIJgGGNs5889gtkIgPRiv2sTKiuBJsRUlEQIhAKJV044VJNATAzB6/dBIjeRb0WEYf7c9iInrTsqm2YXH",
- "dev": "desarrollo.bin?v=240",
- "devSha": "0e2aa6ec76fc467843b6f5ae54fd27b4b3b87750cc55d4d4842daec31b328f1f",
- "devSig": "MEYCIQCuZOnnFfcMVb/MkZ5hSW/8AiUBDKIy8n7VruXq4tcXlwIhALir7bGxicZ/g3HlgnKZ7rBQDBggKdnW2I+GGUkGRnGV",
- "apk": "omnitrix.apk?v=240",
- "apkSha": "42f1d04430bf7b36aa2c07a781f132fd964d900af48dd7fdcbacf1ca9d36f38e"
+ "file": "app.html?v=250",
+ "sha": "2a83c47cc2ce24869b39a851236724a9699ebaae61129d2ee777258c72037bdf",
+ "sig": "MEQCIDlqyPWu9PEmTNEM/SrFt/B+VxBVT3hcEw4Zt2HjoiwGAiBzkp8tdSdGlDCQJR/v5BWxaE+1pL+AdZj3NeVeGC6d7Q==",
+ "dev": "desarrollo.bin?v=250",
+ "devSha": "267a72ea3b06581a9cae48b751121e85e48d2289bf2b877502c01166609eea5f",
+ "devSig": "MEUCIBuYUMwgI953i2yoDVyAX66Ot7aB5NLk0iyIeFQsoDdHAiEAgzH34XUq/rgnccnvO4H9YU4HV49OkzlLdAB+WVa5gX8=",
+ "apk": "omnitrix.apk?v=250",
+ "apkSha": "0718a813c87fd963f06ff84074b3980a8e9154f02e7787f9ef58bcec8ec2019a"
 }
