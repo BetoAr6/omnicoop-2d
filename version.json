@@ -1,0 +1,23 @@
+{
+ "build": 140,
+ "version": "1.3.1",
+ "shell": 2,
+ "notes": [
+  "La app y la web se actualizan solas: cuando haya una mejora, te avisan y la aplican.",
+  "Al crear una sala, comparte el enlace y tu amigo entra directo desde el navegador.",
+  "Antes de cambiar un movimiento, lo ves en acción contra un muñeco.",
+  "Dos vidas: si tumban a tu alienígena vuelves a ser Ben, con el Omnitrix apagado 25 segundos.",
+  "Ruleta nueva: el Omnitrix gira 15 segundos y se clava en tu premio con un estallido verde.",
+  "En el móvil, la portada y los menús son solo para ti. Para jugar con alguien, JUGAR ONLINE.",
+  "Jefes que pelean de verdad, y puedes lanzarles rocas, barriles o coches.",
+  "Partida protegida y mejoras firmadas: nadie puede colar una copia falsa."
+ ],
+ "file": "app.html?v=140",
+ "sha": "647fa5cb3140a1ae407796711e5c707846939d829f6a8084d296c8b1872b8dbc",
+ "sig": "MEYCIQDhSLWiKWvjpydbmosNLlNykcuGAjQ/MArT1JVwBNBuTQIhAKsnAJcPKIzl5IzD2UzWRoAR8whlzmS+efcmEAmcAzXW",
+ "dev": "desarrollo.bin?v=140",
+ "devSha": "e290ec5bbadfed5c0bc932a560d9ff1c5ec661d45214d64c7ea9330af9e11868",
+ "devSig": "MEUCICywHEZSF1mcPj7CHtiVo9y8RhzF1gOxWX4rNzlgkmJfAiEAk5hscG5Wz6H1GKF0H4OA2tRUIm2zqnUeIAJMOtnWRNg=",
+ "apk": "omnitrix.apk?v=140",
+ "apkSha": "7c16dad7162e428f220e49bbca19d1201c2097f268d8509aaba46e2878ef3743"
+}
