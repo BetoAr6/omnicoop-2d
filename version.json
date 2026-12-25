@@ -1,6 +1,6 @@
 {
- "build": 160,
- "version": "1.4.0",
+ "build": 170,
+ "version": "1.4.1",
  "shell": 2,
  "notes": [
   "Online para cuatro: comparte el código de tu sala y jugáis hasta cuatro a la vez.",
@@ -12,12 +12,12 @@
   "Con más gente, enemigos y jefes más duros.",
   "Arreglado: ya no te quedas atrapado si cae el jefe que te tenía agarrado."
  ],
- "file": "app.html?v=160",
- "sha": "67d975e5d3fcf492ea5d8375b1a93be1640d20a9933fbdf9891873bba2b76264",
- "sig": "MEUCIA56v84OGQxMV7aa+klllTri7hjmig9XfwS2Rz2MkTZ7AiEA7nzDCVAQOYgmFX6lQgCdlsDCz8QxRfoqMS+f4++HxYk=",
- "dev": "desarrollo.bin?v=160",
- "devSha": "fd872b3fcd778233e8ea7c6a015c2e2c556828c2f3fe5fd2ec9a8648a277f99e",
- "devSig": "MEUCIQDC5EIO2L8Otw2AcjqbHxrUWGwBIODXhJQ1BUreLeiKEQIgbtczYDk8A+JrAm+YQ4QvTpnKrR6HYvHSt6/r8WCvT5A=",
- "apk": "omnitrix.apk?v=160",
- "apkSha": "e3692f725b39cc6526ed8c5a3d7f163d7b42c74fef42cd3e2b48868f0a065a9f"
+ "file": "app.html?v=170",
+ "sha": "6b24a59c91e082a09b2e04f3b694293c44f83f08116a55533ddcd647ffa36b6f",
+ "sig": "MEUCIC+lI6+qN3JjTaxVlGN1/L/wdEnOTt30RzqmFBeyYquzAiEAjUNdzDnZaXR42GlsrFUmqS7r2O82QkE+Y3UFkGysLKE=",
+ "dev": "desarrollo.bin?v=170",
+ "devSha": "d946dd51644b47cf0199fc25c35f4518ebd4780032c942adfbc02de4aebf26fe",
+ "devSig": "MEQCIDw8ffp2zbhdC+68G6SWZ/E+PyYd6D1jf6TpAnJASl7SAiBDREkZFpME/B5Ei45ol8zBb7WdOQzKhSBSdZ2ph3sozw==",
+ "apk": "omnitrix.apk?v=170",
+ "apkSha": "487d176cfcbac7e23c9daee87a5b9d711d73a75749bda6c031e3284563a15e25"
 }
