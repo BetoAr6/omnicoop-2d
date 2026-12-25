@@ -1,6 +1,6 @@
 # Omnitrix Arena 2D
 
-Juego de acción en pixel art, para una persona o dos por internet. Hecho por aficionados, sin ánimo de lucro.
+Juego de acción en pixel art, para una persona o hasta cuatro por internet. Hecho por aficionados, sin ánimo de lucro.
 
 ## Jugar
 
@@ -11,10 +11,10 @@ Juego de acción en pixel art, para una persona o dos por internet. Hecho por af
 
 La web y la app se actualizan solas y conservan la partida.
 
-## Con un amigo
+## Con tus amigos
 
-Toca JUGAR ONLINE, crea una sala y comparte el enlace. Tu amigo puede entrar desde la web o desde la app.
-Los dos aparatos se conectan directamente, así que cada uno puede ver la dirección IP del otro.
+Toca JUGAR ONLINE, crea una sala y comparte el enlace. Pueden entrar hasta tres más, desde la web o desde la app.
+Cada invitado se conecta directamente con quien crea la sala, así que ambos pueden ver la dirección IP del otro.
 
 ## Controles
 

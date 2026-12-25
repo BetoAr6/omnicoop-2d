@@ -1,23 +1,23 @@
 {
- "build": 150,
- "version": "1.3.2",
+ "build": 160,
+ "version": "1.4.0",
  "shell": 2,
  "notes": [
-  "La app y la web se actualizan solas: cuando haya una mejora, te avisan y la aplican.",
-  "En línea, cada pantalla enseña solo sus propias teclas y avisos.",
-  "Al crear una sala, comparte el enlace y tu amigo entra directo desde el navegador.",
-  "Antes de cambiar un movimiento, lo ves en acción contra un muñeco.",
-  "Dos vidas: si tumban a tu alienígena vuelves a ser Ben, con el Omnitrix apagado 25 segundos.",
-  "Ruleta nueva: el Omnitrix gira 15 segundos y se clava en tu premio con un estallido verde.",
-  "En el móvil, la portada y los menús son solo para ti. Para jugar con alguien, JUGAR ONLINE.",
-  "Jefes que pelean de verdad, y puedes lanzarles rocas, barriles o coches."
+  "Online para cuatro: comparte el código de tu sala y jugáis hasta cuatro a la vez.",
+  "Niveles con el doble de salas: de nueve a quince antes de cada jefe.",
+  "Acertijos que abren puertas: memoria, luces, rayos, parejas, bloques y cerraduras de ADN.",
+  "Zonas de parkour: el Omnitrix se apaga y solo queda saltar. Y persecuciones sin tregua.",
+  "Un alienígena cada vez: para cambiar, vuelve a ser Ben. Al máximo, cambias al momento.",
+  "Tu punto de control se guarda: sal cuando quieras y sigue desde el mapa.",
+  "Con más gente, enemigos y jefes más duros.",
+  "Arreglado: ya no te quedas atrapado si cae el jefe que te tenía agarrado."
  ],
- "file": "app.html?v=150",
- "sha": "364dce94228f9faa985c8d581cae97642b07dcc0f77c72c88991a9d31ae67b45",
- "sig": "MEQCIF9+wPPylS6WtnKN9JvXW6SOj3CYDyd/MkAi4f+t8uhNAiBaCltYfOxegl0vVZD14ZiA0aQ8yuvAgg+CP+BlFYk0GQ==",
- "dev": "desarrollo.bin?v=150",
- "devSha": "3ffe07d7799ea0359dde96100763fbaa71285ca55b057803a2b9252dca3a58c0",
- "devSig": "MEYCIQCXqw7pxdJ8niJG89M4cg0b0MHO8gnMEfAdx+us4xBJSwIhAJR9jAlEFH9MGt/HnZRXnsC3Ks/pXO3mSifdIUTJ2oQK",
- "apk": "omnitrix.apk?v=150",
- "apkSha": "b60364a4842db944e537d8bb086df7fb9dd44d4be9a3dab6015ccf4199a2a41a"
+ "file": "app.html?v=160",
+ "sha": "67d975e5d3fcf492ea5d8375b1a93be1640d20a9933fbdf9891873bba2b76264",
+ "sig": "MEUCIA56v84OGQxMV7aa+klllTri7hjmig9XfwS2Rz2MkTZ7AiEA7nzDCVAQOYgmFX6lQgCdlsDCz8QxRfoqMS+f4++HxYk=",
+ "dev": "desarrollo.bin?v=160",
+ "devSha": "fd872b3fcd778233e8ea7c6a015c2e2c556828c2f3fe5fd2ec9a8648a277f99e",
+ "devSig": "MEUCIQDC5EIO2L8Otw2AcjqbHxrUWGwBIODXhJQ1BUreLeiKEQIgbtczYDk8A+JrAm+YQ4QvTpnKrR6HYvHSt6/r8WCvT5A=",
+ "apk": "omnitrix.apk?v=160",
+ "apkSha": "e3692f725b39cc6526ed8c5a3d7f163d7b42c74fef42cd3e2b48868f0a065a9f"
 }
