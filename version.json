@@ -1,21 +1,23 @@
 {
- "build": 200,
- "version": "1.7.0",
+ "build": 210,
+ "version": "1.8.0",
  "shell": 2,
  "notes": [
-  "Pasa tu partida del celular a la computadora con un código: AJUSTES, PASAR MI PARTIDA.",
-  "Seis esquivas seguidas, sin gastar energía. En cuanto paras, se recargan solas.",
-  "Los enemigos avisan con un «!» antes de pegar: ahora sí da tiempo a esquivar.",
-  "La esquiva te hace intocable un poco más de tiempo.",
-  "El Omnitrix vuelve a los 15 segundos en vez de 25.",
-  "Arreglado: los enemigos del nivel 1 desaparecían de la pantalla al atacar."
+  "Siete misiones especiales: la invasión Highbreed, la llegada de Vilgax, Galván Prime y más.",
+  "Cada misión tiene su reto: defender un refugio, romper portales, cargar cañones, dar luz.",
+  "Siete alienígenas especiales, creados para este juego. Solo se ganan en su misión.",
+  "La ruleta tiene su sitio en la base: gira con las fichas que ganas jugando.",
+  "Premios nuevos: fichas, auras de color y una segunda oportunidad si caes.",
+  "La ruleta ya no da siempre un alienígena: ahora enseña la probabilidad de verdad.",
+  "Un villano nuevo, El Carcelero, y siete escenarios nuevos.",
+  "Todo funciona a solas, entre dos y online hasta cuatro."
  ],
- "file": "app.html?v=200",
- "sha": "51fea8c4b300e38dc5e0d12b816e6658e5fbd514bc6b3bb5818e39c6bd45e600",
- "sig": "MEQCIB8k4AqXzb2tssd0JY5MK6nrgdAv34Dfq8yXnOcxCdRlAiBoRFCYMfKTZUkGdc3hYmudwpYP2PmAvIhDlarB1w26Tw==",
- "dev": "desarrollo.bin?v=200",
- "devSha": "aba82c444248004b51858fe49c48f49694e19df4933c17cabf0151820f065601",
- "devSig": "MEUCIQCff8OzDuTtAbdOgEhY4+GPj1soBTuinwMW7cPl5+VuvwIgbJpQaerTO6xACy+3ZICxfxYcc9guAYQ1S00Hz5UcMT8=",
- "apk": "omnitrix.apk?v=200",
- "apkSha": "c07466b61883bff8c50ee90764f8fe0ea6ef7aa1da8b71ec8952424ac2c2cdc1"
+ "file": "app.html?v=210",
+ "sha": "9bae650bb17c1de38c63b26299f36b34e5b040f7188e6c6f16289c42eec75195",
+ "sig": "MEYCIQDmrZudwUuCcoobiLReL3fi3BQXROclHlxN8I4p+dDXyAIhAKBRnIe7mF3Xean7nTSVJMSiyv5QZnbmvAI8pfU44NhH",
+ "dev": "desarrollo.bin?v=210",
+ "devSha": "53d6dc0ffae0f6a5ae79ac29a2e6c2becae63a423f3d8dbdfaea33f77c87ddca",
+ "devSig": "MEYCIQCvyDeU5i4hv2Oa6c09acTseH0vBU2ieb3oOdzP7UD7dwIhAMDLjufwnDSuKILn5R9OcGF8U9WUI6KxOT5Ke8kGyslD",
+ "apk": "omnitrix.apk?v=210",
+ "apkSha": "34d50cae1303e88cca9a0091ad1d716189d3d0b14b9f2c492788b56bf04f11fe"
 }
