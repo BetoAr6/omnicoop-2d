@@ -1,20 +1,22 @@
 {
- "build": 280,
- "version": "1.13.0",
+ "build": 290,
+ "version": "1.14.0",
  "shell": 2,
  "notes": [
-  "Los cuatro Ben y Ben 10.000 van con la ropa y los colores oficiales de su serie.",
-  "Sus alienígenas también: se acabó el tinte turquesa, dorado y neón.",
-  "Los jugadores 2, 3 y 4 siguen en azul, naranja y morado para no confundirse.",
-  "Solo Ben Supremacía y Ben 10.000 evolucionan a los Supremos, como en la serie.",
-  "Al evolucionar a un Supremo recuperas toda la vida, una vez cada 20 segundos."
+  "Cada alienígena golpea ya a su manera: taladro, hielo, bloques, rayos…",
+  "Los movimientos pasan de uno a otro con suavidad y cada golpe deja su estela.",
+  "Nueve ataques nuevos sacados de las hojas:",
+  "Swampfire se vuelve árbol, Diamondhead levanta una cresta de cristal,",
+  "Eye Guy abre cien ojos y suelta un rayo trenzado, Lodestar lanza su herradura,",
+  "Snare-oh ata a cinco y gira como un ciclón, Water Hazard para disparos con agua",
+  "y Alien X hace nacer una estrella en su pecho."
  ],
- "file": "app.html?v=280",
- "sha": "03315039dcd06891ec1d4d753040db3b887abbd90de5b1752ae7ab33e9d1d2ac",
- "sig": "MEUCIC0gL/eW1pbaE/SHVMPt26QXE8HVhQ985+gTxpFIqPs9AiEA2zaOC/TOmIkdZRxUxfagCxQ/oAJhOu7nwOmJ/dofg7s=",
- "dev": "desarrollo.bin?v=280",
- "devSha": "8d08ffcb4b8c983100f6a4d60435b60d0fd1d29ec9e05aa1f8b7660b4c72c843",
- "devSig": "MEUCIQCFzmqf4MISGwfY8i/9u0c+J7tvz8Ke2BVX6mW0ngMPwAIgVrTPJpeGzkU6+ZjWRA2qFViePToV0xCUW6yY7GPoeVQ=",
- "apk": "omnitrix.apk?v=280",
- "apkSha": "bb30d418b5e68bc667294f9cd1868fe33e3ae7d012906abe9aa1be9a4fa16722"
+ "file": "app.html?v=290",
+ "sha": "82f464aecc4f116edff4929dfcbe07ae866b440d9ef77149ca04a3da6561a678",
+ "sig": "MEYCIQDPpuwt3k3zguIIkteyDVAf9k7R/x+yDbZyNMWgwRryQgIhAKKwFT4DB1edmd9oJiiQCZHL2jvk3pI9APlSHde7zp6r",
+ "dev": "desarrollo.bin?v=290",
+ "devSha": "16b35332e37c21ddc77a41b825d5467fbeee1f2938eaaffb7494b16a212c0f25",
+ "devSig": "MEUCIQCpMDwPVvDvBf1WPWtA/rXzSIuFS/LxwdAaY+F61SCSqQIgaXEGYigPir+ByrH1x91QYPijGIkmq27R255L9pNl9GA=",
+ "apk": "omnitrix.apk?v=290",
+ "apkSha": "c0316b9cc4476b96af1d46e972a6e6d6c98fe4233182f25dbeb34d5ae9a767e9"
 }
