@@ -1,21 +1,19 @@
 {
- "build": 300,
- "version": "1.15.0",
+ "build": 310,
+ "version": "1.16.0",
  "shell": 2,
  "notes": [
-  "Los 240 ataques del juego ya son únicos: 64 nuevos, y ninguno se repite.",
-  "Goop llama a su ovni, Gravattack choca dos planetas, Clockwork para el tiempo en un reloj,",
-  "Chromastone lanza arcoíris, Ditto hace una torre que se cae, Bloxx arma puños gigantes,",
-  "Way Big abre el suelo con su rayo, Kickin Hawk canta y baja en picado, y muchos más.",
-  "Arreglado: esquivar o volver a ser Ben a mitad de un ataque podía dejarte",
-  "flotando, invisible o gigante durante un rato."
+  "Tus dibujos ya están en el juego: los 80 alienígenas corren, golpean, saltan y reciben",
+  "daño con sus propios cuadros, en vez de un muñeco doblado por piezas.",
+  "En la carrera hay cuatro pasos, y cada golpe tiene preparación e impacto.",
+  "Los colores de los jugadores 2, 3 y 4 también se aplican a los cuadros nuevos."
  ],
- "file": "app.html?v=300",
- "sha": "feb3de5be40848d9cdd58f08f32320d205757fa05969555bc06e7a3043243dc3",
- "sig": "MEQCIAkv1JRI4wy5G5DVDKV6uvuIgFX9K1orC1n/aGEkxa5ZAiAb+jervwSYj0tiTK+h8bBNAkyiusw7LKTUdPIn1p0Q6A==",
- "dev": "desarrollo.bin?v=300",
- "devSha": "729593bd5d9a60b167730f043515042c434d38475236ca10025d3d155b6c02ee",
- "devSig": "MEYCIQDS7A0lNXtkzRnY+1WCB6G7TTH8mYN5jJvBdgQbyxVFOAIhAOqPo7fjRMGTRNrvRb89TtTQQMzjHjLOkKpmg1kVRDS4",
- "apk": "omnitrix.apk?v=300",
- "apkSha": "c40fe628b634c17ff8c1fcfdd1c98eae3f9b19d06cfebf70a03d8d8646d5265f"
+ "file": "app.html?v=310",
+ "sha": "4348f9d0acb7b2065c9a9fdd38187e7c719bb3ebc468101ba566231e17571e5a",
+ "sig": "MEYCIQC0cyNchHZkgMDzGzSq+gSGe6SH0nwSvE1BMnzIN35sdwIhALV6cR+Y0SmhAiR4VfiuzKUFxeTfeImVytaPCeEi+EYP",
+ "dev": "desarrollo.bin?v=310",
+ "devSha": "5cf62541f0681660b654d7fdd97e339b1e102b83d10e8021e892f3ce45a43186",
+ "devSig": "MEQCIHnKq3UMQ9LnTaoqU6K4aNN7QOGq0FClc9PdNh3QidahAiA3h0PyIL8bimzu4NZyjUNsHE3UGZh17fxrShX5xBgiWA==",
+ "apk": "omnitrix.apk?v=310",
+ "apkSha": "7ad19c128daac8970dfa1d85a986144171c0253955f5ff1209d697083a9d79f0"
 }
