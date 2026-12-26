@@ -1,19 +1,19 @@
 {
- "build": 340,
- "version": "1.19.0",
+ "build": 350,
+ "version": "1.20.0",
  "shell": 2,
  "notes": [
-  "Imagen nítida: se acabó lo borroso, sobre todo al girar el celular o ampliar la pantalla.",
-  "Los sprites tienen los colores, el contorno y el tamaño de píxel del original,",
-  "así que se ven igual parados, corriendo y atacando.",
-  "El juego pesa menos: se descarga más rápido."
+  "Dibujos nuevos en alta resolución: Big Chuck, Crashocker, Atomic-X, Humungoopsaur y los",
+  "Supremos de Cannonbolt, Arctiguana, Gravattack, Grey Matter y Echo Echo.",
+  "También los ataques de Fourmungousaur y Big Chill Supremo.",
+  "Caras más claras en los 80 alienígenas: se distinguen mejor ojos, dientes y manos."
  ],
- "file": "app.html?v=340",
- "sha": "b78dabd080184536003b2a32ed2d2cc93fd4570aa7cc8b13ada9c23046f71836",
- "sig": "MEYCIQDsqQjRiBYgBmwKii3l7jHTlaJoE/OwGaA+Rq3cXEw/WwIhAKstIkkS2y8Hw0Fe8gpM0g96WrMOSyoi8TTpAzjTLZ1v",
- "dev": "desarrollo.bin?v=340",
- "devSha": "7c3ac5b4506b6ff91a1a460337407684cffecd1ca7cb3610a26b3fdfd9ed8168",
- "devSig": "MEYCIQDDJSwHMUI/ukb+BdU5GnC9PzLqMmcclbw4XxfI9abgBQIhAN79n/7JmaTDjo4IQ5wBlvbIlicOhIW77nxPRs12ZSpC",
- "apk": "omnitrix.apk?v=340",
- "apkSha": "e6f8be9b3c3b434c172f9e003d4c96eff02f583a1f8f4344cef62380efa525a1"
+ "file": "app.html?v=350",
+ "sha": "ddef6cf6b06f5ba479bf393109d9c1ceefa517952180b058049b1b1942788a0a",
+ "sig": "MEQCIC9rBgeeNv8VBO1IsSgpa+d0rOk6QZZfpUxpJJu8LIW7AiAYAB3YQPcpd+tsoUOdU6KCLwkOHTyJOynbXU5nV4Bslg==",
+ "dev": "desarrollo.bin?v=350",
+ "devSha": "9d1fba6d8b1745aa918ca357b163f696d1593383fb3d7a7630983de671602371",
+ "devSig": "MEYCIQCqLKVuNyUwIWn2L7WaAt0DcSSNrqgB2iOD0ogCPyhDIwIhAJc0v9cw+DL1majmIVil9wYnynBjxgt3Fy4zBQlge0VB",
+ "apk": "omnitrix.apk?v=350",
+ "apkSha": "2d218b15c37c761d2da1d8763aff33fda0221c019e021c1bf25e754e5588f651"
 }
