@@ -1,17 +1,19 @@
 {
- "build": 330,
- "version": "1.18.0",
+ "build": 340,
+ "version": "1.19.0",
  "shell": 2,
  "notes": [
-  "Ya tienen poses propias en sus ataques Whampire, Way Big y los Supremos",
-  "de Humungousaur, Swampfire, Echo Echo y Wildmutt: quedan completas todas tus hojas."
+  "Imagen nítida: se acabó lo borroso, sobre todo al girar el celular o ampliar la pantalla.",
+  "Los sprites tienen los colores, el contorno y el tamaño de píxel del original,",
+  "así que se ven igual parados, corriendo y atacando.",
+  "El juego pesa menos: se descarga más rápido."
  ],
- "file": "app.html?v=330",
- "sha": "a0a026046f6f25a0c5842dde3ce62471e2b4c30972774b9c1ef2153883d18705",
- "sig": "MEYCIQCLuKe3eovn20sZkk8wYfrZOf+Oq6SonbZdXbY5KHWcNwIhAKan/wICbeDVX5P+VP3yeSWj+8+ay96NcmM3THG6siNw",
- "dev": "desarrollo.bin?v=330",
- "devSha": "2ceb82a816cd4829b6ca13d39bcbdf62da4a08bb016db435bcea486d77394b70",
- "devSig": "MEQCIFktX0MEdBkcZz3eZIci7wr9IZiuRTWcbyus1Pa2tJtJAiBr+oNVdZr8yb/Veca9/MQ2uV+nKVg5K0E9OuXaUQ/3hg==",
- "apk": "omnitrix.apk?v=330",
- "apkSha": "3848ba50bb0827762f4c38929bfece227f4cbe10b25b6eef506f87f9213113b8"
+ "file": "app.html?v=340",
+ "sha": "b78dabd080184536003b2a32ed2d2cc93fd4570aa7cc8b13ada9c23046f71836",
+ "sig": "MEYCIQDsqQjRiBYgBmwKii3l7jHTlaJoE/OwGaA+Rq3cXEw/WwIhAKstIkkS2y8Hw0Fe8gpM0g96WrMOSyoi8TTpAzjTLZ1v",
+ "dev": "desarrollo.bin?v=340",
+ "devSha": "7c3ac5b4506b6ff91a1a460337407684cffecd1ca7cb3610a26b3fdfd9ed8168",
+ "devSig": "MEYCIQDDJSwHMUI/ukb+BdU5GnC9PzLqMmcclbw4XxfI9abgBQIhAN79n/7JmaTDjo4IQ5wBlvbIlicOhIW77nxPRs12ZSpC",
+ "apk": "omnitrix.apk?v=340",
+ "apkSha": "e6f8be9b3c3b434c172f9e003d4c96eff02f583a1f8f4344cef62380efa525a1"
 }
