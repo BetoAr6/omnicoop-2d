@@ -1,22 +1,20 @@
 {
- "build": 270,
- "version": "1.12.0",
+ "build": 280,
+ "version": "1.13.0",
  "shell": 2,
  "notes": [
-  "Cada misión especial se juega con el Ben de su serie. Sin ese Ben, no se abre.",
-  "Los Supremos son cosa de Ben Supremacía. Dos misiones nuevas para los demás:",
-  "EL JUICIO DE ALIEN X, con Fuerza Alienígena: contra Albedo, que se transforma como tú.",
-  "EL ROBO DE FEEDBACK, con Omniverse: Feedback, Swampfire y Atomix.",
-  "Cada alienígena tiene ahora su forma de estar, correr, saltar y celebrar.",
-  "XLR8 y Fasttrack dejan estela, Echo Echo y Ditto celebran con sus copias.",
-  "No pierdes nada: lo que ya habías ganado sigue siendo tuyo."
+  "Los cuatro Ben y Ben 10.000 van con la ropa y los colores oficiales de su serie.",
+  "Sus alienígenas también: se acabó el tinte turquesa, dorado y neón.",
+  "Los jugadores 2, 3 y 4 siguen en azul, naranja y morado para no confundirse.",
+  "Solo Ben Supremacía y Ben 10.000 evolucionan a los Supremos, como en la serie.",
+  "Al evolucionar a un Supremo recuperas toda la vida, una vez cada 20 segundos."
  ],
- "file": "app.html?v=270",
- "sha": "ca24c8c31a0d96a0a1bdeb4b4ee85cb9e0f92f6d2e0839918df8be0e10158eb1",
- "sig": "MEQCIFBqE8hV/HDE3hHIScNasCerx5QLlxOTnHGzgtIqCW83AiB1CTC+X64Apq2iib9J45vfN6S3Sh/A7JxKoUDSelkXQQ==",
- "dev": "desarrollo.bin?v=270",
- "devSha": "383f13546fd9b7b692acb54ef8eeb67af7730d439a35eabfe346c8a31b5cc9a0",
- "devSig": "MEUCIHZSWkyT+AqPzr7fH8LViZj/C619AzTSzmBjPs9wavvXAiEAqLAeuJ7r++jOOe4SlMAM3TYKKGq2u3zdnqGLe0GHQ88=",
- "apk": "omnitrix.apk?v=270",
- "apkSha": "964995f6896eed097b5d455751aed3f2f9377e88e89c0557c1d2fdf1f84fbca6"
+ "file": "app.html?v=280",
+ "sha": "03315039dcd06891ec1d4d753040db3b887abbd90de5b1752ae7ab33e9d1d2ac",
+ "sig": "MEUCIC0gL/eW1pbaE/SHVMPt26QXE8HVhQ985+gTxpFIqPs9AiEA2zaOC/TOmIkdZRxUxfagCxQ/oAJhOu7nwOmJ/dofg7s=",
+ "dev": "desarrollo.bin?v=280",
+ "devSha": "8d08ffcb4b8c983100f6a4d60435b60d0fd1d29ec9e05aa1f8b7660b4c72c843",
+ "devSig": "MEUCIQCFzmqf4MISGwfY8i/9u0c+J7tvz8Ke2BVX6mW0ngMPwAIgVrTPJpeGzkU6+ZjWRA2qFViePToV0xCUW6yY7GPoeVQ=",
+ "apk": "omnitrix.apk?v=280",
+ "apkSha": "bb30d418b5e68bc667294f9cd1868fe33e3ae7d012906abe9aa1be9a4fa16722"
 }
