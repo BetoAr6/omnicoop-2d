@@ -1,18 +1,17 @@
 {
- "build": 320,
- "version": "1.17.0",
+ "build": 330,
+ "version": "1.18.0",
  "shell": 2,
  "notes": [
-  "Cada habilidad y cada definitiva tiene ahora sus propias poses: prepara, ataca y termina.",
-  "73 alienígenas ya las llevan, con tus dibujos.",
-  "Los demás usan sus cuadros de golpe hasta que tengan los suyos."
+  "Ya tienen poses propias en sus ataques Whampire, Way Big y los Supremos",
+  "de Humungousaur, Swampfire, Echo Echo y Wildmutt: quedan completas todas tus hojas."
  ],
- "file": "app.html?v=320",
- "sha": "b511722ee4e1ce9e3a2ad3b0b1d71c7d6068e9d522ba88ff1c64625df84388bc",
- "sig": "MEQCIFQJCGRzv0pQUCgg1CZbSS2PHEayIbZfP2H1t51RBk8RAiBfonrWgB3LxZghZp+UPJsNeOPEvyGVBo4TWwwgWlDDsw==",
- "dev": "desarrollo.bin?v=320",
- "devSha": "ea6e189efcbe1c8d9d0615e87b3d76862a9ae7233e81264d207e7b574038eaf8",
- "devSig": "MEUCIAzMqIa/m1lc6QgVxViNRnSfHGQGDXjANPNCpIMLhZk8AiEA8w6ystEngW3CSfRVV0EmYN5QRk+Lwb2nWsi462qgxAY=",
- "apk": "omnitrix.apk?v=320",
- "apkSha": "59dc9b570be7ae85f4f4f860ec9534e2bd4df4196833d924dcbacd33258e6e03"
+ "file": "app.html?v=330",
+ "sha": "a0a026046f6f25a0c5842dde3ce62471e2b4c30972774b9c1ef2153883d18705",
+ "sig": "MEYCIQCLuKe3eovn20sZkk8wYfrZOf+Oq6SonbZdXbY5KHWcNwIhAKan/wICbeDVX5P+VP3yeSWj+8+ay96NcmM3THG6siNw",
+ "dev": "desarrollo.bin?v=330",
+ "devSha": "2ceb82a816cd4829b6ca13d39bcbdf62da4a08bb016db435bcea486d77394b70",
+ "devSig": "MEQCIFktX0MEdBkcZz3eZIci7wr9IZiuRTWcbyus1Pa2tJtJAiBr+oNVdZr8yb/Veca9/MQ2uV+nKVg5K0E9OuXaUQ/3hg==",
+ "apk": "omnitrix.apk?v=330",
+ "apkSha": "3848ba50bb0827762f4c38929bfece227f4cbe10b25b6eef506f87f9213113b8"
 }
