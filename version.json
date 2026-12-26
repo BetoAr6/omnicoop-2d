@@ -1,22 +1,21 @@
 {
- "build": 290,
- "version": "1.14.0",
+ "build": 300,
+ "version": "1.15.0",
  "shell": 2,
  "notes": [
-  "Cada alienígena golpea ya a su manera: taladro, hielo, bloques, rayos…",
-  "Los movimientos pasan de uno a otro con suavidad y cada golpe deja su estela.",
-  "Nueve ataques nuevos sacados de las hojas:",
-  "Swampfire se vuelve árbol, Diamondhead levanta una cresta de cristal,",
-  "Eye Guy abre cien ojos y suelta un rayo trenzado, Lodestar lanza su herradura,",
-  "Snare-oh ata a cinco y gira como un ciclón, Water Hazard para disparos con agua",
-  "y Alien X hace nacer una estrella en su pecho."
+  "Los 240 ataques del juego ya son únicos: 64 nuevos, y ninguno se repite.",
+  "Goop llama a su ovni, Gravattack choca dos planetas, Clockwork para el tiempo en un reloj,",
+  "Chromastone lanza arcoíris, Ditto hace una torre que se cae, Bloxx arma puños gigantes,",
+  "Way Big abre el suelo con su rayo, Kickin Hawk canta y baja en picado, y muchos más.",
+  "Arreglado: esquivar o volver a ser Ben a mitad de un ataque podía dejarte",
+  "flotando, invisible o gigante durante un rato."
  ],
- "file": "app.html?v=290",
- "sha": "82f464aecc4f116edff4929dfcbe07ae866b440d9ef77149ca04a3da6561a678",
- "sig": "MEYCIQDPpuwt3k3zguIIkteyDVAf9k7R/x+yDbZyNMWgwRryQgIhAKKwFT4DB1edmd9oJiiQCZHL2jvk3pI9APlSHde7zp6r",
- "dev": "desarrollo.bin?v=290",
- "devSha": "16b35332e37c21ddc77a41b825d5467fbeee1f2938eaaffb7494b16a212c0f25",
- "devSig": "MEUCIQCpMDwPVvDvBf1WPWtA/rXzSIuFS/LxwdAaY+F61SCSqQIgaXEGYigPir+ByrH1x91QYPijGIkmq27R255L9pNl9GA=",
- "apk": "omnitrix.apk?v=290",
- "apkSha": "c0316b9cc4476b96af1d46e972a6e6d6c98fe4233182f25dbeb34d5ae9a767e9"
+ "file": "app.html?v=300",
+ "sha": "feb3de5be40848d9cdd58f08f32320d205757fa05969555bc06e7a3043243dc3",
+ "sig": "MEQCIAkv1JRI4wy5G5DVDKV6uvuIgFX9K1orC1n/aGEkxa5ZAiAb+jervwSYj0tiTK+h8bBNAkyiusw7LKTUdPIn1p0Q6A==",
+ "dev": "desarrollo.bin?v=300",
+ "devSha": "729593bd5d9a60b167730f043515042c434d38475236ca10025d3d155b6c02ee",
+ "devSig": "MEYCIQDS7A0lNXtkzRnY+1WCB6G7TTH8mYN5jJvBdgQbyxVFOAIhAOqPo7fjRMGTRNrvRb89TtTQQMzjHjLOkKpmg1kVRDS4",
+ "apk": "omnitrix.apk?v=300",
+ "apkSha": "c40fe628b634c17ff8c1fcfdd1c98eae3f9b19d06cfebf70a03d8d8646d5265f"
 }
