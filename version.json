@@ -1,19 +1,18 @@
 {
- "build": 310,
- "version": "1.16.0",
+ "build": 320,
+ "version": "1.17.0",
  "shell": 2,
  "notes": [
-  "Tus dibujos ya están en el juego: los 80 alienígenas corren, golpean, saltan y reciben",
-  "daño con sus propios cuadros, en vez de un muñeco doblado por piezas.",
-  "En la carrera hay cuatro pasos, y cada golpe tiene preparación e impacto.",
-  "Los colores de los jugadores 2, 3 y 4 también se aplican a los cuadros nuevos."
+  "Cada habilidad y cada definitiva tiene ahora sus propias poses: prepara, ataca y termina.",
+  "73 alienígenas ya las llevan, con tus dibujos.",
+  "Los demás usan sus cuadros de golpe hasta que tengan los suyos."
  ],
- "file": "app.html?v=310",
- "sha": "4348f9d0acb7b2065c9a9fdd38187e7c719bb3ebc468101ba566231e17571e5a",
- "sig": "MEYCIQC0cyNchHZkgMDzGzSq+gSGe6SH0nwSvE1BMnzIN35sdwIhALV6cR+Y0SmhAiR4VfiuzKUFxeTfeImVytaPCeEi+EYP",
- "dev": "desarrollo.bin?v=310",
- "devSha": "5cf62541f0681660b654d7fdd97e339b1e102b83d10e8021e892f3ce45a43186",
- "devSig": "MEQCIHnKq3UMQ9LnTaoqU6K4aNN7QOGq0FClc9PdNh3QidahAiA3h0PyIL8bimzu4NZyjUNsHE3UGZh17fxrShX5xBgiWA==",
- "apk": "omnitrix.apk?v=310",
- "apkSha": "7ad19c128daac8970dfa1d85a986144171c0253955f5ff1209d697083a9d79f0"
+ "file": "app.html?v=320",
+ "sha": "b511722ee4e1ce9e3a2ad3b0b1d71c7d6068e9d522ba88ff1c64625df84388bc",
+ "sig": "MEQCIFQJCGRzv0pQUCgg1CZbSS2PHEayIbZfP2H1t51RBk8RAiBfonrWgB3LxZghZp+UPJsNeOPEvyGVBo4TWwwgWlDDsw==",
+ "dev": "desarrollo.bin?v=320",
+ "devSha": "ea6e189efcbe1c8d9d0615e87b3d76862a9ae7233e81264d207e7b574038eaf8",
+ "devSig": "MEUCIAzMqIa/m1lc6QgVxViNRnSfHGQGDXjANPNCpIMLhZk8AiEA8w6ystEngW3CSfRVV0EmYN5QRk+Lwb2nWsi462qgxAY=",
+ "apk": "omnitrix.apk?v=320",
+ "apkSha": "59dc9b570be7ae85f4f4f860ec9534e2bd4df4196833d924dcbacd33258e6e03"
 }
